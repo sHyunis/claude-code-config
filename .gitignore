@@ -1,0 +1,14 @@
+# Claude Code 캐시/세션
+cache/
+projects/
+plugins/
+memory/
+.claude.json
+settings.json
+keybindings.json
+statsig/
+*.log
+.git/
+
+# OS
+.DS_Store

@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(chmod:*)",
+      "Bash(./install.sh)",
+      "WebFetch(domain:raw.githubusercontent.com)"
+    ]
+  }
+}
